@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class MineRunner
+public class MineSweeper
 {
     public static void main(String[] args)
     {
